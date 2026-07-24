@@ -163,14 +163,4 @@ If you prefer running them in separate terminals:
 
 ---
 
-## 👥 Project Contributors
-
-We appreciate the efforts of everyone who contributed to this project:
-
-- [**GV Bharadwaj** (GVBharadwaj18)](https://github.com/GVBharadwaj18/)
-- [**Pradeep** (pradeep2702999)](https://github.com/pradeep2702999)
-- [**Raghavendra Sai** (raghavendrasai27)](https://github.com/raghavendrasai27)
-- [**Deepak** (Deepak1081)](https://github.com/Deepak1081)
-- [**Teja Sai** (tejasaich47-rgb)](https://github.com/tejasaich47-rgb)
-
 
